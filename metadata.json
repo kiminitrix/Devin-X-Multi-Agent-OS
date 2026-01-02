@@ -1,0 +1,8 @@
+{
+  "name": "Devin-X Multi-Agent OS",
+  "description": "An autonomous multi-agent AI software engineering platform inspired by Devin, powered by Gemini 2.0. Plan, code, and execute tasks through a coordinated swarm of specialized AI agents.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
